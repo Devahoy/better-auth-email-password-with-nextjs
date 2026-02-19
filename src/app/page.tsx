@@ -4,7 +4,7 @@ import Link from "next/link";
 const BLOG_POST_URL =
   "https://www.devahoy.com/videos/build-login-with-better-auth-nextjs/";
 const SOURCE_CODE_URL =
-  "https://github.com/devahoy/email-password-better-auth-nextjs";
+  "https://github.com/devahoy/better-auth-email-password-with-nextjs";
 
 export default function Home() {
   return (
